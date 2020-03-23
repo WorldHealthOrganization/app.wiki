@@ -1,8 +1,10 @@
-# Overview
+# Welcome to the WHO Project
+
+## Overview
 
 We aim to build technology to help contain, mitigate, and prevent COVID-19.  
 
-# Teams 
+## Teams 
 
 We are a self-organizing system that has leads of key areas who act as facilitators.  The leads will help coordinate and communicate activity of their subgroup so that we can work in a sustainable distributed fashion.  If you're interested in getting involved with a specific area, please contact the lead of the group.
 
@@ -19,7 +21,7 @@ We are a self-organizing system that has leads of key areas who act as facilitat
 * Governance - Dean & Chris F
 * Content Strategy, Localization, Translation - Shilpa Apte
 
-# Resources 
+## Resources 
 
 * [Slack Group](https://join.slack.com/t/who-app/shared_invite/zt-cylowls6-Q7iQPvTAenkN_Yb9MLxVIw) - We use this for all asynchronous communication
 
@@ -29,11 +31,11 @@ We are a self-organizing system that has leads of key areas who act as facilitat
 
 * [GitHub](https://github.com/WorldHealthOrganization/app)
 
-# Interested in Volunteering?  
+## Interested in Volunteering?  
 
 [Volunteer Signup](https://forms.gle/FUugWvUVvMcV3dLJA)
 
-# Getting Started
+## Getting Started
 
 [Here](https://github.com/WorldHealthOrganization/app/blob/master/ONBOARDING.md) is how to onboard and start contributing.
 
