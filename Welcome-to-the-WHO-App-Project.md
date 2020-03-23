@@ -35,4 +35,4 @@ We are a self-organizing system that has leads of key areas who act as facilitat
 
 # Getting Started
 
- Here is how to onboard and start contributing.
+[Here](https://github.com/WorldHealthOrganization/app/blob/master/ONBOARDING.md) is how to onboard and start contributing.
