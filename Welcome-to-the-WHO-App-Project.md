@@ -25,6 +25,6 @@ We are a self-organizing system that has leads of key areas who act as facilitat
 
 * [Google Drive](https://drive.google.com/open?id=1E-4r7m7OKJrVYW1J-aieP_fBWArxbmVe) - All documents relating to this working group are posted here
 
-* [Volunteer Signup] (https://forms.gle/FUugWvUVvMcV3dLJA)
-* [Forum] (https://groups.google.com/forum/#!forum/who-app)
-* [GitHub] (https://github.com/WorldHealthOrganization/app)
+* [Volunteer Signup](https://forms.gle/FUugWvUVvMcV3dLJA)
+* [Forum](https://groups.google.com/forum/#!forum/who-app)
+* [GitHub](https://github.com/WorldHealthOrganization/app)
