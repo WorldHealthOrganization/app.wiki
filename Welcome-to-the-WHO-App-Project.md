@@ -23,5 +23,4 @@ We are a self-organizing system that has leads of key areas who act as facilitat
 
 * [Slack Group](https://join.slack.com/t/who-app/shared_invite/zt-cylowls6-Q7iQPvTAenkN_Yb9MLxVIw) - We use this for all asynchronous communication
 
-* [Google Drive](https://drive.google.com/open?id=1E-4r7m7OKJrVYW1J-aieP_fBWArxbmVe) - All documents relating to this workgroup are stored here
-
+* [Google Drive](https://drive.google.com/open?id=1E-4r7m7OKJrVYW1J-aieP_fBWArxbmVe) - All documents relating to this working group are posted here
