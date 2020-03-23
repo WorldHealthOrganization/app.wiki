@@ -19,12 +19,20 @@ We are a self-organizing system that has leads of key areas who act as facilitat
 * Governance - Dean & Chris F
 * Content Strategy, Localization, Translation - Shilpa Apte
 
-# Resources
+# Resources 
 
 * [Slack Group](https://join.slack.com/t/who-app/shared_invite/zt-cylowls6-Q7iQPvTAenkN_Yb9MLxVIw) - We use this for all asynchronous communication
 
 * [Google Drive](https://drive.google.com/open?id=1E-4r7m7OKJrVYW1J-aieP_fBWArxbmVe) - All documents relating to this working group are posted here
 
-* [Volunteer Signup](https://forms.gle/FUugWvUVvMcV3dLJA)
 * [Forum](https://groups.google.com/forum/#!forum/who-app)
+
 * [GitHub](https://github.com/WorldHealthOrganization/app)
+
+# Interested in Volunteering?  
+
+[Volunteer Signup](https://forms.gle/FUugWvUVvMcV3dLJA)
+
+# Getting Started
+
+ is how to onboard and start contributing.
