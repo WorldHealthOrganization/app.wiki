@@ -11,12 +11,12 @@ We are a self-organizing system that has leads of key areas who act as facilitat
 * Engineering - Hunter Spinks 
 * Product - Karen Wong
 * Design and Branding - Vivian
-* User Testing - PJ
+* User Testing - Prageeth Jayathissa (PJ)
 * Content Strategy - Daniel Kraft
-* Medical Expertise - Daniel Kraft and PJ
+* Medical Expertise - Daniel Kraft and Prageeth Jayathissa (PJ)
 * Privacy and Compliance - Mark Graves
 * Security - TBD
-* Finance - PJ and Chris F
+* Finance - Chris F and Prageeth Jayathissa (PJ)
 * App Store Deployment and Liaison - Chris F
 * Governance - Dean & Chris F
 * Content Strategy, Localization, Translation - Shilpa Apte
