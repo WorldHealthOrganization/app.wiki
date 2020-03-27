@@ -4,11 +4,11 @@
 We are a self-organizing group that is responsible for facilitating discussions on product strategy, feature roadmap and prioritization, as well as facilitating cross-team communication.
 
 ## Team Members
-Karen Wong (Lead)
-Amanda Lin
-Charmaine
-Angela
-Bob Lee
+* Karen Wong (Lead)
+* Amanda Lin
+* Charmaine
+* Angela
+* Bob Lee
 
 ## Current Efforts
 
