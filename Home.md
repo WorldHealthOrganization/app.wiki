@@ -15,7 +15,7 @@ We are a self-organizing system that has leads of key areas who act as facilitat
 * Content Strategy - Daniel Kraft
 * Medical Expertise - Daniel Kraft and Prageeth Jayathissa (PJ)
 * Privacy and Compliance - Mark Graves
-* Security - TBD
+* Security - Bob Lee
 * Finance - Chris F and Prageeth Jayathissa (PJ)
 * App Store Deployment and Liaison - Chris F
 * Governance - Dean & Chris F
