@@ -7,6 +7,8 @@ We are a self-organizing group that is responsible for facilitating discussions 
 Karen Wong (Lead)
 Amanda Lin
 Charmaine
+Angela
+Bob Lee
 
 ## Current Efforts
 
