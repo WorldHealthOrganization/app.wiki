@@ -20,8 +20,9 @@ We are a self-organizing system that has leads of key areas who act as facilitat
 
 ## Interested in Volunteering?  
 
-[General Signup](https://forms.gle/FUugWvUVvMcV3dLJA)
-[Translation Signup](https://docs.google.com/forms/d/e/1FAIpQLSewnYoz4xJWzuPGbbOZscnosmsl1j4BLvBFZLSZEt4inB9S2Q/viewform)
+* [General Signup](https://forms.gle/FUugWvUVvMcV3dLJA)
+
+* [Translation Signup](https://docs.google.com/forms/d/e/1FAIpQLSewnYoz4xJWzuPGbbOZscnosmsl1j4BLvBFZLSZEt4inB9S2Q/viewform)
 
 ## Getting Started
 
