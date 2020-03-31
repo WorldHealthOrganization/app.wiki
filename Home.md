@@ -6,20 +6,7 @@ We aim to build technology to help contain, mitigate, and prevent COVID-19.
 
 ## Teams 
 
-We are a self-organizing system that has leads of key areas who act as facilitators.  The leads will help coordinate and communicate activity of their subgroup so that we can work in a sustainable distributed fashion.  If you're interested in getting involved with a specific area, please contact the lead of the group.
-
-* Engineering - Hunter Spinks and Advay Mengle
-* Product - Karen Wong
-* Design - Kristina Plummer and David Kaneda
-* User Testing - Prageeth Jayathissa (PJ)
-* Content Strategy - Daniel Kraft
-* Medical Expertise - Daniel Kraft and Prageeth Jayathissa (PJ)
-* Privacy and Compliance - Mark Graves
-* Security - Bob Lee
-* Finance - Chris F and Prageeth Jayathissa (PJ)
-* App Store Deployment and Liaison - Chris F
-* Governance - Dean & Chris F
-* Content Strategy, Localization, Translation - Shilpa Apte
+We are a self-organizing system that has leads of key areas who act as facilitators. The leads will help coordinate and communicate activity of their subgroup so that we can work in a sustainable distributed fashion.
 
 ## Resources 
 
@@ -33,7 +20,8 @@ We are a self-organizing system that has leads of key areas who act as facilitat
 
 ## Interested in Volunteering?  
 
-[Volunteer Signup](https://forms.gle/FUugWvUVvMcV3dLJA)
+[General Signup](https://forms.gle/FUugWvUVvMcV3dLJA)
+[Translation Signup](https://docs.google.com/forms/d/e/1FAIpQLSewnYoz4xJWzuPGbbOZscnosmsl1j4BLvBFZLSZEt4inB9S2Q/viewform)
 
 ## Getting Started
 
