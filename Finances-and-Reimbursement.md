@@ -5,7 +5,7 @@
 
 3. Spend and place the reciept in the reciepts folder https://drive.google.com/drive/folders/1jkxOR4f0iHuahFAwglq1YhmAcU4BIgxH
 
-4. Prageeth (PJ) will reimburse you sometime in April
+4. Prageeth (PJ) will reimburse you sometime in May
 
 ## Budget Available
 
